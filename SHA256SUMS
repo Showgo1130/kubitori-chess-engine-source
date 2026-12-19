@@ -1,0 +1,4 @@
+2ecba87750dc4dbd47085c1975610980f0cedba87ebab2e47a91f43ba5c3404c  stockfish-19-lite-single.js (as shipped in Kubitori Chess, 28360 bytes)
+ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de  stockfish-19-lite-single.wasm (as shipped, 1845971 bytes, identical to upstream v19.0.1 release asset)
+61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b  nn-61e7af4bb97d.nnue (lite NNUE network by Chris Bao / sscg13, embedded in the wasm)
+0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b  COPYING.txt (GPLv3, as shipped in the app bundle)

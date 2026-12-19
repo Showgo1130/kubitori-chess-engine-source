@@ -1,0 +1,58 @@
+アプリ内表記案（設定画面「ライセンス／エンジンについて」）
+※コード変更はまだ。言語対応レーン完了後に取り込む。
+※URLは公開リポジトリ作成後に確定。想定: https://github.com/Showgo1130/kubitori-chess-engine-source
+
+----------------------------------------------------------------
+[English]
+
+Chess engine
+
+Kubitori Chess uses Stockfish.js 19.0.1 (lite, single-threaded
+WebAssembly build), based on the Stockfish chess engine.
+
+Stockfish © T. Romstad, M. Costalba, J. Kiiski, G. Linscott and other
+contributors. Stockfish.js © Chess.com, LLC. NNUE network
+(nn-61e7af4bb97d) by Chris Bao (sscg13).
+
+The engine is free software licensed under the GNU General Public
+License version 3 (GPLv3). It runs as a separate program and is
+distributed unmodified. The complete corresponding source code is
+available at:
+
+https://github.com/Showgo1130/kubitori-chess-engine-source
+
+Kubitori Chess is not affiliated with or endorsed by the Stockfish
+project or Chess.com.
+
+[ボタン] View engine source / License (GPLv3)
+
+----------------------------------------------------------------
+[日本語]
+
+チェスエンジン
+
+Kubitori Chess は、Stockfish チェスエンジンを基にした
+Stockfish.js 19.0.1（lite・シングルスレッド WebAssembly ビルド）を
+使用しています。
+
+Stockfish © T. Romstad, M. Costalba, J. Kiiski, G. Linscott および
+その他の貢献者。Stockfish.js © Chess.com, LLC。
+NNUE ネットワーク（nn-61e7af4bb97d）は Chris Bao（sscg13）によるものです。
+
+エンジンは GNU General Public License version 3（GPLv3）の
+フリーソフトウェアで、独立したプログラムとして無改変で配布されています。
+対応するソースコード一式はこちらで公開しています。
+
+https://github.com/Showgo1130/kubitori-chess-engine-source
+
+Kubitori Chess は Stockfish プロジェクトおよび Chess.com とは
+関係がなく、公認を受けたものではありません。
+
+[ボタン] エンジンのソースを見る / ライセンス（GPLv3）
+----------------------------------------------------------------
+
+実装メモ:
+- 設定画面の既存エンジン表記を上記に差し替え、URLはタップで外部ブラウザ。
+- GPLv3全文は既にアプリ同梱（assets/game/engine/COPYING.txt）。
+  「ライセンス」ボタンから表示できるとなお良い。
+- ストア掲載文にも同URLと帰属を1行入れる（store-listing 側で対応）。
